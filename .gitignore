@@ -1,0 +1,9 @@
+# Secrets and local-only files - never commit
+.env
+*.key
+*.pem
+secrets/
+private/
+*.local.conf
+*.local.lcf
+boxjs*.json
