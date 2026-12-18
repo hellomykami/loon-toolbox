@@ -1,0 +1,11 @@
+#!name = 华图去广告
+#!desc = 去除华图 App 开屏广告与弹窗广告（adType 1/7），保留首页横幅等运营位
+#!author = hellomykami
+#!homepage = https://github.com/hellomykami/loon-toolbox
+#!system = iOS
+
+[Script]
+http-request ^https://yyfapi\.huatu\.com/api/marketing/position/ad/list script-path=https://raw.githubusercontent.com/hellomykami/loon-toolbox/main/scripts/huatu-adblock.js, requires-body=true, timeout=10, tag=华图去开屏弹窗
+
+[MITM]
+hostname = %APPEND% yyfapi.huatu.com
