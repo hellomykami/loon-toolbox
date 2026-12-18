@@ -7,8 +7,10 @@
  *   adType=1  弹窗广告（750x1334 全屏图，进入首页后请求）
  *   adType=2/3/5 首页横幅、瓷片区、科目页等运营位（保留，不拦截）
  *
- * 处理方式：http-request 阶段读请求体，命中 adType 1/7 时直接返回
- * 与服务端一致结构的空广告响应，不发往服务器；其余广告位原样放行。
+ * 双重处理：
+ *   1. request 阶段读请求体，命中 adType 1/7 直接返回空广告响应；
+ *   2. response 阶段兜底，过滤掉全屏尺寸（宽>=700 且高>=1200）的
+ *      广告素材，防止请求体拿不到时漏拦；横幅等小尺寸运营位保留。
  */
 
 const BLOCKED_AD_TYPES = new Set(["1", "7"]);
@@ -19,29 +21,63 @@ function parseForm(body) {
   for (const pair of body.split("&")) {
     const idx = pair.indexOf("=");
     if (idx > 0) {
-      params[decodeURIComponent(pair.slice(0, idx))] =
-        decodeURIComponent(pair.slice(idx + 1).replace(/\+/g, " "));
+      try {
+        params[decodeURIComponent(pair.slice(0, idx))] =
+          decodeURIComponent(pair.slice(idx + 1).replace(/\+/g, " "));
+      } catch (e) {
+        // 忽略无法解码的字段
+      }
     }
   }
   return params;
 }
 
-const params = parseForm($request.body);
+function isFullScreenAd(ad) {
+  return ad && Number(ad.width) >= 700 && Number(ad.height) >= 1200;
+}
 
-if (BLOCKED_AD_TYPES.has(params.adType)) {
-  $done({
-    response: {
-      status: 200,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        extra: {},
-        owner: "",
-        data: { adList: [], meetingGiftList: [] },
-        code: 10000,
-        msg: "success",
-      }),
-    },
-  });
+if (typeof $response !== "undefined" && $response && $response.body) {
+  // response 阶段兜底
+  try {
+    const obj = JSON.parse($response.body);
+    const data = obj && obj.data;
+    if (data && Array.isArray(data.adList)) {
+      const before = data.adList.length;
+      data.adList = data.adList.filter((ad) => !isFullScreenAd(ad));
+      if (data.adList.length !== before) {
+        if (Array.isArray(data.meetingGiftList)) {
+          data.meetingGiftList = data.meetingGiftList.filter(
+            (ad) => !isFullScreenAd(ad)
+          );
+        }
+        $done({ body: JSON.stringify(obj) });
+      } else {
+        $done({});
+      }
+    } else {
+      $done({});
+    }
+  } catch (e) {
+    $done({});
+  }
 } else {
-  $done({});
+  // request 阶段按广告位拦截
+  const params = parseForm($request.body);
+  if (BLOCKED_AD_TYPES.has(params.adType)) {
+    $done({
+      response: {
+        status: 200,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          extra: {},
+          owner: "",
+          data: { adList: [], meetingGiftList: [] },
+          code: 10000,
+          msg: "success",
+        }),
+      },
+    });
+  } else {
+    $done({});
+  }
 }
