@@ -1,14 +1,13 @@
 #!name = 华图去广告
-#!desc = 去除华图 App 开屏广告与弹窗广告（adType 1/7），保留首页横幅等运营位
+#!desc = 去除华图 App 开屏广告与弹窗广告（全屏素材），保留首页横幅、功能 tab 等运营位
 #!author = hellomykami
 #!homepage = https://github.com/hellomykami/loon-toolbox
 #!system = iOS
 #!loon_version = 3.5.1(983)
-#!date = 2026-12-18
+#!date = 2026-12-19
 
 [Script]
-request if ${url} ~= /^https:\/\/yyfapi\.huatu\.com\/api\/marketing\/position\/ad\/list/ && ${request.method} == "POST" then script("https://raw.githubusercontent.com/hellomykami/loon-toolbox/main/scripts/huatu-adblock.js?v=3") with requires_body=true, timeout=10, tag="华图去开屏弹窗-请求"
-response if ${url} ~= /^https:\/\/yyfapi\.huatu\.com\/api\/marketing\/position\/ad\/list/ && ${response.status} == 200 then script("https://raw.githubusercontent.com/hellomykami/loon-toolbox/main/scripts/huatu-adblock.js?v=3") with requires_body=true, timeout=10, tag="华图去开屏弹窗-响应"
+response if ${url} ~= /^https:\/\/yyfapi\.huatu\.com\/api\/marketing\/position\/ad\/list/ && ${response.status} == 200 then script("https://raw.githubusercontent.com/hellomykami/loon-toolbox/main/scripts/huatu-adblock.js?v=4") with requires_body=true, timeout=10, tag="华图去开屏弹窗"
 
 [MitM]
 hostname = yyfapi.huatu.com
