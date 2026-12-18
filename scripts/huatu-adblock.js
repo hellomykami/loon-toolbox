@@ -44,6 +44,7 @@ if (typeof $response !== "undefined" && $response && $response.body) {
     if (data && Array.isArray(data.adList)) {
       const before = data.adList.length;
       data.adList = data.adList.filter((ad) => !isFullScreenAd(ad));
+      console.log("[huatu-adblock] response ads=" + before + " removed=" + (before - data.adList.length));
       if (data.adList.length !== before) {
         if (Array.isArray(data.meetingGiftList)) {
           data.meetingGiftList = data.meetingGiftList.filter(
@@ -63,6 +64,7 @@ if (typeof $response !== "undefined" && $response && $response.body) {
 } else {
   // request 阶段按广告位拦截
   const params = parseForm($request.body);
+  console.log("[huatu-adblock] request adType=" + (params.adType || "none"));
   if (BLOCKED_AD_TYPES.has(params.adType)) {
     $done({
       response: {

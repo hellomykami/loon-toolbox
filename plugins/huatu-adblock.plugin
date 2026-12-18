@@ -7,8 +7,8 @@
 #!date = 2026-12-18
 
 [Script]
-request if ${url} ~= /^https:\/\/yyfapi\.huatu\.com\/api\/marketing\/position\/ad\/list/ && ${request.method} == "POST" then script("https://raw.githubusercontent.com/hellomykami/loon-toolbox/main/scripts/huatu-adblock.js") with requires_body=true, timeout=10, tag="华图去开屏弹窗-请求"
-response if ${url} ~= /^https:\/\/yyfapi\.huatu\.com\/api\/marketing\/position\/ad\/list/ && ${response.status} == 200 then script("https://raw.githubusercontent.com/hellomykami/loon-toolbox/main/scripts/huatu-adblock.js") with requires_body=true, timeout=10, tag="华图去开屏弹窗-响应"
+request if ${url} ~= /^https:\/\/yyfapi\.huatu\.com\/api\/marketing\/position\/ad\/list/ && ${request.method} == "POST" then script("https://raw.githubusercontent.com/hellomykami/loon-toolbox/main/scripts/huatu-adblock.js?v=3") with requires_body=true, timeout=10, tag="华图去开屏弹窗-请求"
+response if ${url} ~= /^https:\/\/yyfapi\.huatu\.com\/api\/marketing\/position\/ad\/list/ && ${response.status} == 200 then script("https://raw.githubusercontent.com/hellomykami/loon-toolbox/main/scripts/huatu-adblock.js?v=3") with requires_body=true, timeout=10, tag="华图去开屏弹窗-响应"
 
 [MitM]
 hostname = yyfapi.huatu.com
