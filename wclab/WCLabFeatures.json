@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798356838,
+  "timestamp": 1798364302,
   "categories": [
     {
       "id": "visual",
@@ -87,18 +87,8 @@
       "symbol": "paintpalette"
     },
     {
-      "id": "append8081_visual_home",
-      "title": "【追加·8.0.81】界面与首页",
-      "symbol": "paintpalette"
-    },
-    {
       "id": "append_chat_message",
       "title": "【追加】聊天与消息",
-      "symbol": "bubble.left.and.bubble.right"
-    },
-    {
-      "id": "append8081_chat_message",
-      "title": "【追加·8.0.81】聊天与消息",
       "symbol": "bubble.left.and.bubble.right"
     },
     {
@@ -107,18 +97,8 @@
       "symbol": "person.2"
     },
     {
-      "id": "append8081_group_contacts",
-      "title": "【追加·8.0.81】群聊与联系人",
-      "symbol": "person.2"
-    },
-    {
       "id": "append_camera_scan",
       "title": "【追加】拍摄与扫一扫",
-      "symbol": "camera"
-    },
-    {
-      "id": "append8081_camera_scan",
-      "title": "【追加·8.0.81】拍摄与扫一扫",
       "symbol": "camera"
     },
     {
@@ -127,18 +107,8 @@
       "symbol": "photo.on.rectangle"
     },
     {
-      "id": "append8081_album_media",
-      "title": "【追加·8.0.81】相册与媒体",
-      "symbol": "photo.on.rectangle"
-    },
-    {
       "id": "append_voice_dictation",
       "title": "【追加】语音与听写",
-      "symbol": "mic"
-    },
-    {
-      "id": "append8081_voice_dictation",
-      "title": "【追加·8.0.81】语音与听写",
       "symbol": "mic"
     },
     {
@@ -147,18 +117,8 @@
       "symbol": "video"
     },
     {
-      "id": "append8081_voip",
-      "title": "【追加·8.0.81】通话",
-      "symbol": "video"
-    },
-    {
       "id": "append_search",
       "title": "【追加】搜索",
-      "symbol": "magnifyingglass"
-    },
-    {
-      "id": "append8081_search",
-      "title": "【追加·8.0.81】搜索",
       "symbol": "magnifyingglass"
     },
     {
@@ -167,18 +127,8 @@
       "symbol": "camera.aperture"
     },
     {
-      "id": "append8081_moments",
-      "title": "【追加·8.0.81】朋友圈",
-      "symbol": "camera.aperture"
-    },
-    {
       "id": "append_status",
       "title": "【追加】微信状态",
-      "symbol": "face.smiling"
-    },
-    {
-      "id": "append8081_status",
-      "title": "【追加·8.0.81】微信状态",
       "symbol": "face.smiling"
     },
     {
@@ -187,18 +137,8 @@
       "symbol": "note.text"
     },
     {
-      "id": "append8081_fav_notes",
-      "title": "【追加·8.0.81】收藏与笔记",
-      "symbol": "note.text"
-    },
-    {
       "id": "append_emoticon",
       "title": "【追加】表情",
-      "symbol": "smiley"
-    },
-    {
-      "id": "append8081_emoticon",
-      "title": "【追加·8.0.81】表情",
       "symbol": "smiley"
     },
     {
@@ -207,13 +147,8 @@
       "symbol": "wand.and.stars"
     },
     {
-      "id": "append8081_xiaowei_ai",
-      "title": "【追加·8.0.81】小微与 AI",
-      "symbol": "wand.and.stars"
-    },
-    {
-      "id": "append8081_schedule",
-      "title": "【追加·8.0.81】提醒",
+      "id": "append_schedule",
+      "title": "【追加】提醒",
       "symbol": "alarm"
     },
     {
@@ -224,11 +159,6 @@
     {
       "id": "append_utility",
       "title": "【追加】实用与系统",
-      "symbol": "wrench.and.screwdriver"
-    },
-    {
-      "id": "append8081_utility",
-      "title": "【追加·8.0.81】实用与系统",
       "symbol": "wrench.and.screwdriver"
     }
   ],
@@ -1120,6 +1050,54 @@
       }
     },
     {
+      "id": "clicfg_ipad_multiwindow_ios26_enable",
+      "title": "【8.0.81】iPadOS 26 多窗口",
+      "desc": "8.0.81 新见；仅适用于支持多窗口的 iPad；最低确认 8.0.81，写入 1。",
+      "category": "append_visual_home",
+      "keys": [
+        {
+          "key": "clicfg_ipad_multiwindow_ios26_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ipad_main_window_inactive_notification_enable",
+      "title": "【8.0.81】iPad 主窗口未激活时显示通知",
+      "desc": "8.0.81 新见；SettingNotificationMgr 比较整数是否为 1；最低确认 8.0.81，写入 1。",
+      "category": "append_visual_home",
+      "keys": [
+        {
+          "key": "clicfg_ipad_main_window_inactive_notification_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_notification_enable_multi_level_ios",
+      "title": "【8.0.81】iOS 分级通知",
+      "desc": "8.0.81 新见；SettingNotificationMgr 比较整数是否为 1；最低确认 8.0.81，写入 1。",
+      "category": "append_visual_home",
+      "keys": [
+        {
+          "key": "clicfg_notification_enable_multi_level_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_setting_device_version_preview",
+      "title": "【8.0.81】设置页预览设备版本",
+      "desc": "8.0.81 新见；读取字符串并与「1」比较；最低确认 8.0.81，写入 1。",
+      "category": "append_visual_home",
+      "keys": [
+        {
+          "key": "clicfg_enable_setting_device_version_preview",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_main_session_aggregation_longpress",
       "title": "首页长按会话聚合入口",
       "desc": "MainSessionMgr 初始化时读取；最低确认 8.0.79，写入 1。",
@@ -1127,6 +1105,18 @@
       "keys": [
         {
           "key": "clicfg_main_session_aggregation_longpress",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_unread_aggregation_filter_enable",
+      "title": "【8.0.81】首页筛选聚合的未读聊天",
+      "desc": "8.0.81 新见；MainFrameAggregationLogic 初始化时读取；最低确认 8.0.81，写入 1。",
+      "category": "append_visual_home",
+      "keys": [
+        {
+          "key": "clicfg_unread_aggregation_filter_enable",
           "value": "1"
         }
       ]
@@ -1240,66 +1230,6 @@
       ]
     },
     {
-      "id": "clicfg_ipad_multiwindow_ios26_enable",
-      "title": "iPadOS 26 多窗口",
-      "desc": "8.0.81 新见；仅适用于支持多窗口的 iPad；最低确认 8.0.81，写入 1。",
-      "category": "append8081_visual_home",
-      "keys": [
-        {
-          "key": "clicfg_ipad_multiwindow_ios26_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_ipad_main_window_inactive_notification_enable",
-      "title": "iPad 主窗口未激活时显示通知",
-      "desc": "8.0.81 新见；SettingNotificationMgr 比较整数是否为 1；最低确认 8.0.81，写入 1。",
-      "category": "append8081_visual_home",
-      "keys": [
-        {
-          "key": "clicfg_ipad_main_window_inactive_notification_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_notification_enable_multi_level_ios",
-      "title": "iOS 分级通知",
-      "desc": "8.0.81 新见；SettingNotificationMgr 比较整数是否为 1；最低确认 8.0.81，写入 1。",
-      "category": "append8081_visual_home",
-      "keys": [
-        {
-          "key": "clicfg_notification_enable_multi_level_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_enable_setting_device_version_preview",
-      "title": "设置页预览设备版本",
-      "desc": "8.0.81 新见；读取字符串并与「1」比较；最低确认 8.0.81，写入 1。",
-      "category": "append8081_visual_home",
-      "keys": [
-        {
-          "key": "clicfg_enable_setting_device_version_preview",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_unread_aggregation_filter_enable",
-      "title": "首页筛选聚合的未读聊天",
-      "desc": "8.0.81 新见；MainFrameAggregationLogic 初始化时读取；最低确认 8.0.81，写入 1。",
-      "category": "append8081_visual_home",
-      "keys": [
-        {
-          "key": "clicfg_unread_aggregation_filter_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "clicfg_chat_show_translate_entry",
       "title": "聊天消息始终显示翻译入口",
       "desc": "TranslateMsgUtil 读取布尔值；最低确认 8.0.79，写入 1。",
@@ -1343,6 +1273,18 @@
       "keys": [
         {
           "key": "clicfg_message_menu_order_adjustment",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_msg_media_group_fold_tips_enabled",
+      "title": "【8.0.81】聊天中提示折叠成组的图片和视频",
+      "desc": "8.0.81 新见；只控制折叠提示；最低确认 8.0.81，写入 1。",
+      "category": "append_chat_message",
+      "keys": [
+        {
+          "key": "clicfg_msg_media_group_fold_tips_enabled",
           "value": "1"
         }
       ]
@@ -1468,18 +1410,6 @@
       ]
     },
     {
-      "id": "clicfg_msg_media_group_fold_tips_enabled",
-      "title": "聊天中提示折叠成组的图片和视频",
-      "desc": "8.0.81 新见；只控制折叠提示；最低确认 8.0.81，写入 1。",
-      "category": "append8081_chat_message",
-      "keys": [
-        {
-          "key": "clicfg_msg_media_group_fold_tips_enabled",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "clicfg_chatroom_join_info_display_switch",
       "title": "群成员资料显示进群时间和进群方式",
       "desc": "时间与方式共用此开关, 数据由微信提供；最低确认 8.0.79，写入 1。",
@@ -1499,6 +1429,18 @@
       "keys": [
         {
           "key": "clicfg_contact_tag_optimize_open_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_recommend_remark_backend_prompt",
+      "title": "【8.0.81】联系人推荐备注提示",
+      "desc": "8.0.81 新见；getRecommendRemarkBackendPromptOpenSwitch 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_group_contacts",
+      "keys": [
+        {
+          "key": "clicfg_recommend_remark_backend_prompt",
           "value": "1"
         }
       ]
@@ -1535,6 +1477,30 @@
       "keys": [
         {
           "key": "clicfg_chatroom_new_at_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatroom_at_minitool_entry",
+      "title": "【8.0.81】群聊 @ 列表显示小工具入口",
+      "desc": "8.0.81 新见；ChatRoomContactSelectUtil 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_group_contacts",
+      "keys": [
+        {
+          "key": "clicfg_chatroom_at_minitool_entry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatroom_tool_minitool_enable",
+      "title": "【8.0.81】群工具页显示小工具",
+      "desc": "8.0.81 新见；WAMiniToolChatRoomUtil 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_group_contacts",
+      "keys": [
+        {
+          "key": "clicfg_chatroom_tool_minitool_enable",
           "value": "1"
         }
       ]
@@ -1660,42 +1626,6 @@
       ]
     },
     {
-      "id": "clicfg_recommend_remark_backend_prompt",
-      "title": "联系人推荐备注提示",
-      "desc": "8.0.81 新见；getRecommendRemarkBackendPromptOpenSwitch 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_group_contacts",
-      "keys": [
-        {
-          "key": "clicfg_recommend_remark_backend_prompt",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_chatroom_at_minitool_entry",
-      "title": "群聊 @ 列表显示小工具入口",
-      "desc": "8.0.81 新见；ChatRoomContactSelectUtil 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_group_contacts",
-      "keys": [
-        {
-          "key": "clicfg_chatroom_at_minitool_entry",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_chatroom_tool_minitool_enable",
-      "title": "群工具页显示小工具",
-      "desc": "8.0.81 新见；WAMiniToolChatRoomUtil 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_group_contacts",
-      "keys": [
-        {
-          "key": "clicfg_chatroom_tool_minitool_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "clicfg_c2c_sight_auto_macro_switch_function_enabled",
       "title": "聊天拍摄：自动微距",
       "desc": "仅适用于微信拍摄, 需机型、后置镜头和当前拍摄模式支持微距；最低确认 8.0.79，写入 1。",
@@ -1715,6 +1645,18 @@
       "keys": [
         {
           "key": "clicfg_c2c_sight_zoom_factor_control_function_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_auto_macro_use_normal_session_enable",
+      "title": "【8.0.81】聊天拍摄：普通拍摄会话使用自动微距",
+      "desc": "8.0.81 新见；改变普通拍摄会话中的自动微距策略, 仍受硬件和微距开关限制；最低确认 8.0.81，写入 1。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_auto_macro_use_normal_session_enable",
           "value": "1"
         }
       ]
@@ -1756,6 +1698,42 @@
       ]
     },
     {
+      "id": "clicfg_c2c_sight_lens_switch_transition_enable",
+      "title": "【8.0.81】聊天拍摄：镜头切换过渡动画",
+      "desc": "8.0.81 新见；只影响镜头切换时的画面过渡；最低确认 8.0.81，写入 1。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_lens_switch_transition_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_opt_lock_3a_enable",
+      "title": "【8.0.81】聊天拍摄：拍照锁定对焦、曝光及白平衡",
+      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_lock_3a_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_opt_quality_prioritization",
+      "title": "【8.0.81】拍照速度与质量的优先级",
+      "desc": "8.0.81 新见；非正值按 3 处理, 拍照新接口使用此优先级；已选 2（均衡）；可改为 1（快速）或 3（质量）；最低确认 8.0.81，写入 2。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_quality_prioritization",
+          "value": "2"
+        }
+      ]
+    },
+    {
       "id": "clicfg_scan_opt_focus_only_macro_mode_v1",
       "title": "扫一扫：仅在微距模式下优化对焦",
       "desc": "仅调整扫一扫对焦, 不负责聊天拍照的微距按钮；最低确认 8.0.79，写入 1。",
@@ -1792,6 +1770,30 @@
       ]
     },
     {
+      "id": "clicfg_c2c_sight_audio_optimize_enable",
+      "title": "【8.0.81】聊天拍摄：快门与拍摄音频优化",
+      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_audio_optimize_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_capture_config_report_enable",
+      "title": "【8.0.81】聊天拍摄：采集配置统计",
+      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_capture_config_report_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_c2c_sight_capture_tombstone_enable",
       "title": "聊天拍摄：异常退出诊断记录",
       "desc": "1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.79，写入 1。",
@@ -1811,6 +1813,42 @@
       "keys": [
         {
           "key": "clicfg_c2c_sight_exclude_sightfacade_singleton",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_force_takepictureopt",
+      "title": "【8.0.81】聊天拍摄：强制使用拍照优化流程",
+      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_force_takepictureopt",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_photo_opt_freeze_frame_quick_return_en",
+      "title": "【8.0.81】聊天拍摄：拍照后定格画面并快速返回",
+      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_photo_opt_freeze_frame_quick_return_en",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_photo_return_hold_frame_enable",
+      "title": "【8.0.81】聊天拍摄：返回时暂留上一帧",
+      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_photo_return_hold_frame_enable",
           "value": "1"
         }
       ]
@@ -1847,6 +1885,18 @@
       "keys": [
         {
           "key": "clicfg_c2c_sight_take_photo_fallback_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_first",
+      "title": "【8.0.81】聊天拍摄：优先执行拍照流程",
+      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_first",
           "value": "1"
         }
       ]
@@ -1895,6 +1945,18 @@
       "keys": [
         {
           "key": "clicfg_c2c_sight_take_photo_opt_ws_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_prepare_enable",
+      "title": "【8.0.81】聊天拍摄：提前准备拍照流程",
+      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
+      "category": "append_camera_scan",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_prepare_enable",
           "value": "1"
         }
       ]
@@ -1955,138 +2017,6 @@
       "keys": [
         {
           "key": "clicfg_camera_enable_pro_mode",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_auto_macro_use_normal_session_enable",
-      "title": "聊天拍摄：普通拍摄会话使用自动微距",
-      "desc": "8.0.81 新见；改变普通拍摄会话中的自动微距策略, 仍受硬件和微距开关限制；最低确认 8.0.81，写入 1。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_auto_macro_use_normal_session_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_lens_switch_transition_enable",
-      "title": "聊天拍摄：镜头切换过渡动画",
-      "desc": "8.0.81 新见；只影响镜头切换时的画面过渡；最低确认 8.0.81，写入 1。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_lens_switch_transition_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_take_photo_opt_lock_3a_enable",
-      "title": "聊天拍摄：拍照锁定对焦、曝光及白平衡",
-      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_take_photo_opt_lock_3a_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_take_photo_opt_quality_prioritization",
-      "title": "拍照速度与质量的优先级",
-      "desc": "8.0.81 新见；非正值按 3 处理, 拍照新接口使用此优先级；已选 2（均衡）；可改为 1（快速）或 3（质量）；最低确认 8.0.81，写入 2。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_take_photo_opt_quality_prioritization",
-          "value": "2"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_audio_optimize_enable",
-      "title": "聊天拍摄：快门与拍摄音频优化",
-      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_audio_optimize_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_capture_config_report_enable",
-      "title": "聊天拍摄：采集配置统计",
-      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_capture_config_report_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_force_takepictureopt",
-      "title": "聊天拍摄：强制使用拍照优化流程",
-      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_force_takepictureopt",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_photo_opt_freeze_frame_quick_return_en",
-      "title": "聊天拍摄：拍照后定格画面并快速返回",
-      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_photo_opt_freeze_frame_quick_return_en",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_photo_return_hold_frame_enable",
-      "title": "聊天拍摄：返回时暂留上一帧",
-      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_photo_return_hold_frame_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_take_photo_first",
-      "title": "聊天拍摄：优先执行拍照流程",
-      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_take_photo_first",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_c2c_sight_take_photo_prepare_enable",
-      "title": "聊天拍摄：提前准备拍照流程",
-      "desc": "8.0.81 新见；1 代表该布尔配置为真, 界面仍取决于调用条件；最低确认 8.0.81，写入 1。",
-      "category": "append8081_camera_scan",
-      "keys": [
-        {
-          "key": "clicfg_c2c_sight_take_photo_prepare_enable",
           "value": "1"
         }
       ]
@@ -2176,6 +2106,18 @@
       ]
     },
     {
+      "id": "clicfg_album_send_instant_dismiss",
+      "title": "【8.0.81】从相册发送后立即关闭选择面板",
+      "desc": "8.0.81 新见；AlbumSendOptSwitch 统一按布尔值读取；最低确认 8.0.81，写入 1。",
+      "category": "append_album_media",
+      "keys": [
+        {
+          "key": "clicfg_album_send_instant_dismiss",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_album_send_precompute_masked_thumb",
       "title": "相册发送前预生成带遮罩的缩略图",
       "desc": "AlbumSendOptSwitch 统一按布尔值读取；最低确认 8.0.80，写入 1。",
@@ -2212,6 +2154,30 @@
       ]
     },
     {
+      "id": "clicfg_video_normalize_mirror_transform",
+      "title": "【8.0.81】发送视频时校正镜像方向",
+      "desc": "8.0.81 新见；UploadVideoUtils 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_album_media",
+      "keys": [
+        {
+          "key": "clicfg_video_normalize_mirror_transform",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_livephoto_normalize_mirror_transform",
+      "title": "【8.0.81】发送实况照片时校正视频镜像方向",
+      "desc": "8.0.81 新见；ImageUploadTaskProcessor 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_album_media",
+      "keys": [
+        {
+          "key": "clicfg_livephoto_normalize_mirror_transform",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_chat_video_enable_new_editor",
       "title": "聊天视频新版编辑器",
       "desc": "媒体预览页读取布尔值；最低确认 8.0.79，写入 1。",
@@ -2219,6 +2185,30 @@
       "keys": [
         {
           "key": "clicfg_chat_video_enable_new_editor",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_media_editor_entrance_animation",
+      "title": "【8.0.81】打开图片或视频编辑器的入场动画",
+      "desc": "8.0.81 新见；媒体编辑器布尔开关；最低确认 8.0.81，写入 1。",
+      "category": "append_album_media",
+      "keys": [
+        {
+          "key": "clicfg_ios_media_editor_entrance_animation",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_image_edit_remove_background",
+      "title": "【8.0.81】图片编辑器移除背景",
+      "desc": "8.0.81 新见；EmoticonUtil 读取整数, 非零时开启；最低确认 8.0.81，写入 1。",
+      "category": "append_album_media",
+      "keys": [
+        {
+          "key": "clicfg_image_edit_remove_background",
           "value": "1"
         }
       ]
@@ -2284,61 +2274,13 @@
       ]
     },
     {
-      "id": "clicfg_album_send_instant_dismiss",
-      "title": "从相册发送后立即关闭选择面板",
-      "desc": "8.0.81 新见；AlbumSendOptSwitch 统一按布尔值读取；最低确认 8.0.81，写入 1。",
-      "category": "append8081_album_media",
+      "id": "clicfg_voice_trans_server_emoji_recommend",
+      "title": "【8.0.81】语音转文字时使用服务器推荐的表情",
+      "desc": "8.0.81 新见；VoiceTransMgr 另外读取服务端推荐开关；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
       "keys": [
         {
-          "key": "clicfg_album_send_instant_dismiss",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_video_normalize_mirror_transform",
-      "title": "发送视频时校正镜像方向",
-      "desc": "8.0.81 新见；UploadVideoUtils 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_album_media",
-      "keys": [
-        {
-          "key": "clicfg_video_normalize_mirror_transform",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_livephoto_normalize_mirror_transform",
-      "title": "发送实况照片时校正视频镜像方向",
-      "desc": "8.0.81 新见；ImageUploadTaskProcessor 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_album_media",
-      "keys": [
-        {
-          "key": "clicfg_livephoto_normalize_mirror_transform",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_ios_media_editor_entrance_animation",
-      "title": "打开图片或视频编辑器的入场动画",
-      "desc": "8.0.81 新见；媒体编辑器布尔开关；最低确认 8.0.81，写入 1。",
-      "category": "append8081_album_media",
-      "keys": [
-        {
-          "key": "clicfg_ios_media_editor_entrance_animation",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_image_edit_remove_background",
-      "title": "图片编辑器移除背景",
-      "desc": "8.0.81 新见；EmoticonUtil 读取整数, 非零时开启；最低确认 8.0.81，写入 1。",
-      "category": "append8081_album_media",
-      "keys": [
-        {
-          "key": "clicfg_image_edit_remove_background",
+          "key": "clicfg_voice_trans_server_emoji_recommend",
           "value": "1"
         }
       ]
@@ -2392,6 +2334,30 @@
       ]
     },
     {
+      "id": "clicfg_voice_trans_tail_diff_show_selection",
+      "title": "【8.0.81】语音输入尾部文字有变化时显示选区",
+      "desc": "8.0.81 新见；VoiceTransMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_tail_diff_show_selection",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_trans_tail_diff_simultaneous",
+      "title": "【8.0.81】语音输入同步处理尾部文字差异",
+      "desc": "8.0.81 新见；VoiceTransMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_tail_diff_simultaneous",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_chat_voice_trans_newstyle",
       "title": "新版聊天语音转文字界面",
       "desc": "VoiceTransMgr 读取布尔值；最低确认 8.0.79，写入 1。",
@@ -2440,6 +2406,18 @@
       ]
     },
     {
+      "id": "clicfg_voice_msg_session_auto_translate",
+      "title": "【8.0.81】手动转文字后自动转写本会话后续收到的语音",
+      "desc": "8.0.81 新见；VoiceAutoTranslateHelper 检查本次会话是否已手动转写过语音；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_voice_msg_session_auto_translate",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_voicetrans_translate_entry",
       "title": "语音消息转文字后显示翻译入口",
       "desc": "非零值且文字满足语言判断时可显示；最低确认 8.0.79，写入 1。",
@@ -2464,6 +2442,30 @@
       ]
     },
     {
+      "id": "clicfg_speak_text_setting_open",
+      "title": "【8.0.81】设置页显示文字朗读选项",
+      "desc": "8.0.81 新见；SpeakTextSettingMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_speak_text_setting_open",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_speak_msg_ilink_tts",
+      "title": "【8.0.81】聊天消息使用 iLink 语音合成朗读",
+      "desc": "8.0.81 新见；影响朗读引擎, 不是朗读入口；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_chat_speak_msg_ilink_tts",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_chat_dictation_attachment_enabled",
       "title": "聊天输入区的听写功能",
       "desc": "MMDictationMgr 初始化时读取；最低确认 8.0.79，写入 1。",
@@ -2483,6 +2485,30 @@
       "keys": [
         {
           "key": "clicfg_chat_dictation_command",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_dictation_keep_icon_after_paste",
+      "title": "【8.0.81】聊天粘贴文字后仍显示听写图标",
+      "desc": "8.0.81 新见；MMDictationMgr 设置 keepIconAfterPasteEnabled；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_keep_icon_after_paste",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dictation_icon_keep_on_input_panel_ios",
+      "title": "【8.0.81】在聊天输入面板保留听写图标",
+      "desc": "8.0.81 新见；MMInputToolView 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_dictation_icon_keep_on_input_panel_ios",
           "value": "1"
         }
       ]
@@ -2524,6 +2550,66 @@
       ]
     },
     {
+      "id": "clicfg_chat_dictation_offline_shadow",
+      "title": "【8.0.81】聊天听写并行运行离线识别",
+      "desc": "8.0.81 新见；用于离线旁路识别, 与离线回退不同；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_offline_shadow",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_dictation_raw_context_async_opt",
+      "title": "【8.0.81】聊天听写异步处理原始上下文",
+      "desc": "8.0.81 新见；MMDictationMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_raw_context_async_opt",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatting_voice_dialect_precheck",
+      "title": "【8.0.81】聊天语音预先判断方言",
+      "desc": "8.0.81 新见；DialectChatExptMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_chatting_voice_dialect_precheck",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatting_voice_dialect_precheck_dispatch",
+      "title": "【8.0.81】聊天语音分派方言预检任务",
+      "desc": "8.0.81 新见；DialectChatExptMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_chatting_voice_dialect_precheck_dispatch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatting_voice_dialect_send_precheck",
+      "title": "【8.0.81】语音发出前预先判断方言",
+      "desc": "8.0.81 新见；DialectChatExptMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_chatting_voice_dialect_send_precheck",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_chatting_voice_trans_feedback",
       "title": "聊天语音转文字结果反馈",
       "desc": "DialectChatExptMgr 读取布尔值；最低确认 8.0.80，写入 1。",
@@ -2531,6 +2617,66 @@
       "keys": [
         {
           "key": "clicfg_chatting_voice_trans_feedback",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dialect_chat_dictation_recognize",
+      "title": "【8.0.81】聊天听写识别方言",
+      "desc": "8.0.81 新见；字符串转整数后判断是否非零；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_dictation_recognize",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dialect_chat_press_recognize",
+      "title": "【8.0.81】按住说话时识别方言",
+      "desc": "8.0.81 新见；字符串转整数后判断是否非零；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_press_recognize",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dialect_chat_swipe_up_recognize",
+      "title": "【8.0.81】语音上滑转文字时识别方言",
+      "desc": "8.0.81 新见；字符串转整数后判断是否非零；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_swipe_up_recognize",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dialect_chat_feedback_tip_disable",
+      "title": "【8.0.81】隐藏方言识别反馈提示",
+      "desc": "8.0.81 新见；反向开关, 开启后隐藏提示；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_feedback_tip_disable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dialect_chat_quick_trans_tip_wording_disable",
+      "title": "【8.0.81】隐藏方言快速转文字提示文案",
+      "desc": "8.0.81 新见；反向开关, 开启后隐藏提示；最低确认 8.0.81，写入 1。",
+      "category": "append_voice_dictation",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_quick_trans_tip_wording_disable",
           "value": "1"
         }
       ]
@@ -2572,217 +2718,13 @@
       ]
     },
     {
-      "id": "clicfg_voice_trans_server_emoji_recommend",
-      "title": "语音转文字时使用服务器推荐的表情",
-      "desc": "8.0.81 新见；VoiceTransMgr 另外读取服务端推荐开关；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
+      "id": "clicfg_voip_magnify_and_camera_zoom_ios",
+      "title": "【8.0.81】视频通话：双指放大画面与相机变焦",
+      "desc": "8.0.81 新见；受当前摄像头支持的变焦范围限制；最低确认 8.0.81，写入 1。",
+      "category": "append_voip",
       "keys": [
         {
-          "key": "clicfg_voice_trans_server_emoji_recommend",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_voice_trans_tail_diff_show_selection",
-      "title": "语音输入尾部文字有变化时显示选区",
-      "desc": "8.0.81 新见；VoiceTransMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_voice_trans_tail_diff_show_selection",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_voice_trans_tail_diff_simultaneous",
-      "title": "语音输入同步处理尾部文字差异",
-      "desc": "8.0.81 新见；VoiceTransMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_voice_trans_tail_diff_simultaneous",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_voice_msg_session_auto_translate",
-      "title": "手动转文字后自动转写本会话后续收到的语音",
-      "desc": "8.0.81 新见；VoiceAutoTranslateHelper 检查本次会话是否已手动转写过语音；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_voice_msg_session_auto_translate",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_speak_text_setting_open",
-      "title": "设置页显示文字朗读选项",
-      "desc": "8.0.81 新见；SpeakTextSettingMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_speak_text_setting_open",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_chat_speak_msg_ilink_tts",
-      "title": "聊天消息使用 iLink 语音合成朗读",
-      "desc": "8.0.81 新见；影响朗读引擎, 不是朗读入口；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_chat_speak_msg_ilink_tts",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_chat_dictation_keep_icon_after_paste",
-      "title": "聊天粘贴文字后仍显示听写图标",
-      "desc": "8.0.81 新见；MMDictationMgr 设置 keepIconAfterPasteEnabled；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_chat_dictation_keep_icon_after_paste",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_dictation_icon_keep_on_input_panel_ios",
-      "title": "在聊天输入面板保留听写图标",
-      "desc": "8.0.81 新见；MMInputToolView 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_dictation_icon_keep_on_input_panel_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_chat_dictation_offline_shadow",
-      "title": "聊天听写并行运行离线识别",
-      "desc": "8.0.81 新见；用于离线旁路识别, 与离线回退不同；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_chat_dictation_offline_shadow",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_chat_dictation_raw_context_async_opt",
-      "title": "聊天听写异步处理原始上下文",
-      "desc": "8.0.81 新见；MMDictationMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_chat_dictation_raw_context_async_opt",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_chatting_voice_dialect_precheck",
-      "title": "聊天语音预先判断方言",
-      "desc": "8.0.81 新见；DialectChatExptMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_chatting_voice_dialect_precheck",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_chatting_voice_dialect_precheck_dispatch",
-      "title": "聊天语音分派方言预检任务",
-      "desc": "8.0.81 新见；DialectChatExptMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_chatting_voice_dialect_precheck_dispatch",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_chatting_voice_dialect_send_precheck",
-      "title": "语音发出前预先判断方言",
-      "desc": "8.0.81 新见；DialectChatExptMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_chatting_voice_dialect_send_precheck",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_dialect_chat_dictation_recognize",
-      "title": "聊天听写识别方言",
-      "desc": "8.0.81 新见；字符串转整数后判断是否非零；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_dialect_chat_dictation_recognize",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_dialect_chat_press_recognize",
-      "title": "按住说话时识别方言",
-      "desc": "8.0.81 新见；字符串转整数后判断是否非零；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_dialect_chat_press_recognize",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_dialect_chat_swipe_up_recognize",
-      "title": "语音上滑转文字时识别方言",
-      "desc": "8.0.81 新见；字符串转整数后判断是否非零；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_dialect_chat_swipe_up_recognize",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_dialect_chat_feedback_tip_disable",
-      "title": "隐藏方言识别反馈提示",
-      "desc": "8.0.81 新见；反向开关, 开启后隐藏提示；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_dialect_chat_feedback_tip_disable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_dialect_chat_quick_trans_tip_wording_disable",
-      "title": "隐藏方言快速转文字提示文案",
-      "desc": "8.0.81 新见；反向开关, 开启后隐藏提示；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voice_dictation",
-      "keys": [
-        {
-          "key": "clicfg_dialect_chat_quick_trans_tip_wording_disable",
+          "key": "clicfg_voip_magnify_and_camera_zoom_ios",
           "value": "1"
         }
       ]
@@ -2795,6 +2737,54 @@
       "keys": [
         {
           "key": "VOIPCallType",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voip_default_ringtone_fadein",
+      "title": "【8.0.81】默认来电铃声音量渐强",
+      "desc": "8.0.81 新见；VoIPConfigUtils 读取 0 至 2, VideoRingDataService 映射为 0、2、4 秒；已选 1（渐强 2 秒）；可改为 2（4 秒）；最低确认 8.0.81，写入 1。",
+      "category": "append_voip",
+      "keys": [
+        {
+          "key": "clicfg_voip_default_ringtone_fadein",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voip_ipad_system_call_enable",
+      "title": "【8.0.81】iPad 系统通话界面",
+      "desc": "8.0.81 新见；还需系统通话框架和设备支持；最低确认 8.0.81，写入 1。",
+      "category": "append_voip",
+      "keys": [
+        {
+          "key": "clicfg_voip_ipad_system_call_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voip_mp_interruption_recovery_ipad",
+      "title": "【8.0.81】iPad 多人通话中断后恢复",
+      "desc": "8.0.81 新见；仅针对 iPad 多人通话；最低确认 8.0.81，写入 1。",
+      "category": "append_voip",
+      "keys": [
+        {
+          "key": "clicfg_voip_mp_interruption_recovery_ipad",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voip_multitalk_page_update_enable",
+      "title": "【8.0.81】多人通话页面更新",
+      "desc": "8.0.81 新见；MultiTalkMainViewController 初始化时读取；最低确认 8.0.81，写入 1。",
+      "category": "append_voip",
+      "keys": [
+        {
+          "key": "clicfg_voip_multitalk_page_update_enable",
           "value": "1"
         }
       ]
@@ -2872,66 +2862,6 @@
       ]
     },
     {
-      "id": "clicfg_voip_magnify_and_camera_zoom_ios",
-      "title": "视频通话：双指放大画面与相机变焦",
-      "desc": "8.0.81 新见；受当前摄像头支持的变焦范围限制；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voip",
-      "keys": [
-        {
-          "key": "clicfg_voip_magnify_and_camera_zoom_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_voip_default_ringtone_fadein",
-      "title": "默认来电铃声音量渐强",
-      "desc": "8.0.81 新见；VoIPConfigUtils 读取 0 至 2, VideoRingDataService 映射为 0、2、4 秒；已选 1（渐强 2 秒）；可改为 2（4 秒）；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voip",
-      "keys": [
-        {
-          "key": "clicfg_voip_default_ringtone_fadein",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_voip_ipad_system_call_enable",
-      "title": "iPad 系统通话界面",
-      "desc": "8.0.81 新见；还需系统通话框架和设备支持；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voip",
-      "keys": [
-        {
-          "key": "clicfg_voip_ipad_system_call_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_voip_mp_interruption_recovery_ipad",
-      "title": "iPad 多人通话中断后恢复",
-      "desc": "8.0.81 新见；仅针对 iPad 多人通话；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voip",
-      "keys": [
-        {
-          "key": "clicfg_voip_mp_interruption_recovery_ipad",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_voip_multitalk_page_update_enable",
-      "title": "多人通话页面更新",
-      "desc": "8.0.81 新见；MultiTalkMainViewController 初始化时读取；最低确认 8.0.81，写入 1。",
-      "category": "append8081_voip",
-      "keys": [
-        {
-          "key": "clicfg_voip_multitalk_page_update_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "clicfg_fts_search_box_long_press_ask_xiaowei_ios",
       "title": "首页搜索框：长按语音入口",
       "desc": "与全局搜索语音入口样式分开控制；最低确认 8.0.79，写入 1。",
@@ -2975,6 +2905,18 @@
       "keys": [
         {
           "key": "clicfg_global_search_native_teach_v2",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_fts_home_image_msg_search_enabled",
+      "title": "【8.0.81】首页搜索聊天中的图片消息",
+      "desc": "8.0.81 新见；按字符串的 boolValue 判断, 另有配置来源；最低确认 8.0.81，写入 1。",
+      "category": "append_search",
+      "keys": [
+        {
+          "key": "clicfg_ios_fts_home_image_msg_search_enabled",
           "value": "1"
         }
       ]
@@ -3148,6 +3090,30 @@
       ]
     },
     {
+      "id": "clicfg_ios_websearch_duo_new_style",
+      "title": "【8.0.81】搜索页新版 Duo 样式",
+      "desc": "8.0.81 新见；FTSWebSearchMgr 读取布尔值, 默认开启；最低确认 8.0.81，写入 1。",
+      "category": "append_search",
+      "keys": [
+        {
+          "key": "clicfg_ios_websearch_duo_new_style",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_websearch_teach_flutter",
+      "title": "【8.0.81】搜索引导页使用 Flutter 界面",
+      "desc": "8.0.81 新见；FTSWebSearchUtil 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_search",
+      "keys": [
+        {
+          "key": "clicfg_ios_websearch_teach_flutter",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_ios_websearch_always_show_cancel_button",
       "title": "网页搜索始终显示取消按钮",
       "desc": "WCWebSearchViewControllerNewH5 读取布尔值；最低确认 8.0.79，写入 1。",
@@ -3179,6 +3145,42 @@
       "keys": [
         {
           "key": "clicfg_search_green_mic_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fts_taskbar_desktop_search_sticky_ios",
+      "title": "【8.0.81】下拉任务栏的搜索框吸顶",
+      "desc": "8.0.81 新见；FTSWebSearchUtil 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_search",
+      "keys": [
+        {
+          "key": "clicfg_fts_taskbar_desktop_search_sticky_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fts_xiaowei_guide_word_enabled_ios",
+      "title": "【8.0.81】搜索页显示小微引导词",
+      "desc": "8.0.81 新见；FTSWebSearchUtil 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_search",
+      "keys": [
+        {
+          "key": "clicfg_fts_xiaowei_guide_word_enabled_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fts_xiaowei_guide_word_skip_cache_ttl_ios",
+      "title": "【8.0.81】小微搜索引导词忽略缓存有效期",
+      "desc": "8.0.81 新见；只影响引导词缓存策略；最低确认 8.0.81，写入 1。",
+      "category": "append_search",
+      "keys": [
+        {
+          "key": "clicfg_fts_xiaowei_guide_word_skip_cache_ttl_ios",
           "value": "1"
         }
       ]
@@ -3280,73 +3282,37 @@
       ]
     },
     {
-      "id": "clicfg_ios_fts_home_image_msg_search_enabled",
-      "title": "首页搜索聊天中的图片消息",
-      "desc": "8.0.81 新见；按字符串的 boolValue 判断, 另有配置来源；最低确认 8.0.81，写入 1。",
-      "category": "append8081_search",
+      "id": "clicfg_sns_ask_xiaowei_image_viewer_ios",
+      "title": "【8.0.81】朋友圈图片浏览页的「问小微」入口",
+      "desc": "8.0.81 新见；还需小微服务可用；最低确认 8.0.81，写入 1。",
+      "category": "append_moments",
       "keys": [
         {
-          "key": "clicfg_ios_fts_home_image_msg_search_enabled",
+          "key": "clicfg_sns_ask_xiaowei_image_viewer_ios",
           "value": "1"
         }
       ]
     },
     {
-      "id": "clicfg_ios_websearch_duo_new_style",
-      "title": "搜索页新版 Duo 样式",
-      "desc": "8.0.81 新见；FTSWebSearchMgr 读取布尔值, 默认开启；最低确认 8.0.81，写入 1。",
-      "category": "append8081_search",
+      "id": "clicfg_moments_ai_cover_enabled",
+      "title": "【8.0.81】朋友圈 AI 封面",
+      "desc": "8.0.81 新见；WCFacadeDynamicConfig 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_moments",
       "keys": [
         {
-          "key": "clicfg_ios_websearch_duo_new_style",
+          "key": "clicfg_moments_ai_cover_enabled",
           "value": "1"
         }
       ]
     },
     {
-      "id": "clicfg_ios_websearch_teach_flutter",
-      "title": "搜索引导页使用 Flutter 界面",
-      "desc": "8.0.81 新见；FTSWebSearchUtil 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_search",
+      "id": "clicfg_moments_video_independent_queue_enabled",
+      "title": "【8.0.81】朋友圈视频使用独立处理队列",
+      "desc": "8.0.81 新见；WCMomentsVideoQueue 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_moments",
       "keys": [
         {
-          "key": "clicfg_ios_websearch_teach_flutter",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_fts_taskbar_desktop_search_sticky_ios",
-      "title": "下拉任务栏的搜索框吸顶",
-      "desc": "8.0.81 新见；FTSWebSearchUtil 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_search",
-      "keys": [
-        {
-          "key": "clicfg_fts_taskbar_desktop_search_sticky_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_fts_xiaowei_guide_word_enabled_ios",
-      "title": "搜索页显示小微引导词",
-      "desc": "8.0.81 新见；FTSWebSearchUtil 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_search",
-      "keys": [
-        {
-          "key": "clicfg_fts_xiaowei_guide_word_enabled_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_fts_xiaowei_guide_word_skip_cache_ttl_ios",
-      "title": "小微搜索引导词忽略缓存有效期",
-      "desc": "8.0.81 新见；只影响引导词缓存策略；最低确认 8.0.81，写入 1。",
-      "category": "append8081_search",
-      "keys": [
-        {
-          "key": "clicfg_fts_xiaowei_guide_word_skip_cache_ttl_ios",
+          "key": "clicfg_moments_video_independent_queue_enabled",
           "value": "1"
         }
       ]
@@ -3419,6 +3385,18 @@
       "keys": [
         {
           "key": "clicfg_moments_player_zoom_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_sns_dark_long_press_menu",
+      "title": "【8.0.81】朋友圈深色长按菜单",
+      "desc": "8.0.81 新见；WCFacadeDynamicConfig 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_moments",
+      "keys": [
+        {
+          "key": "clicfg_ios_sns_dark_long_press_menu",
           "value": "1"
         }
       ]
@@ -3736,49 +3714,85 @@
       ]
     },
     {
-      "id": "clicfg_sns_ask_xiaowei_image_viewer_ios",
-      "title": "朋友圈图片浏览页的「问小微」入口",
-      "desc": "8.0.81 新见；还需小微服务可用；最低确认 8.0.81，写入 1。",
-      "category": "append8081_moments",
+      "id": "clicfg_status_metoo_notify_ios",
+      "title": "【8.0.81】通过「我也设个状态」发布时提醒该朋友",
+      "desc": "8.0.81 新见；TextStateMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_status",
       "keys": [
         {
-          "key": "clicfg_sns_ask_xiaowei_image_viewer_ios",
+          "key": "clicfg_status_metoo_notify_ios",
           "value": "1"
         }
       ]
     },
     {
-      "id": "clicfg_moments_ai_cover_enabled",
-      "title": "朋友圈 AI 封面",
-      "desc": "8.0.81 新见；WCFacadeDynamicConfig 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_moments",
+      "id": "clicfg_textstate_ios_enable_notified_users",
+      "title": "【8.0.81】设置状态时指定要提醒的朋友",
+      "desc": "8.0.81 新见；TextStateMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_status",
       "keys": [
         {
-          "key": "clicfg_moments_ai_cover_enabled",
+          "key": "clicfg_textstate_ios_enable_notified_users",
           "value": "1"
         }
       ]
     },
     {
-      "id": "clicfg_moments_video_independent_queue_enabled",
-      "title": "朋友圈视频使用独立处理队列",
-      "desc": "8.0.81 新见；WCMomentsVideoQueue 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_moments",
+      "id": "clicfg_textstate_ios_square_navigation_publish_entry",
+      "title": "【8.0.81】状态广场导航栏显示发布入口",
+      "desc": "8.0.81 新见；TextStateMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_status",
       "keys": [
         {
-          "key": "clicfg_moments_video_independent_queue_enabled",
+          "key": "clicfg_textstate_ios_square_navigation_publish_entry",
           "value": "1"
         }
       ]
     },
     {
-      "id": "clicfg_ios_sns_dark_long_press_menu",
-      "title": "朋友圈深色长按菜单",
-      "desc": "8.0.81 新见；WCFacadeDynamicConfig 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_moments",
+      "id": "clicfg_textstate_ios_square_publish_entry_redesign",
+      "title": "【8.0.81】状态广场新版发布入口",
+      "desc": "8.0.81 新见；TextStateMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_status",
       "keys": [
         {
-          "key": "clicfg_ios_sns_dark_long_press_menu",
+          "key": "clicfg_textstate_ios_square_publish_entry_redesign",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_notify_user_browse_enable",
+      "title": "【8.0.81】状态浏览页显示提醒对象",
+      "desc": "8.0.81 新见；TextStateHeaderSectionView 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_status",
+      "keys": [
+        {
+          "key": "clicfg_textstate_notify_user_browse_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_status_history_detail_prefetch",
+      "title": "【8.0.81】提前加载历史状态详情",
+      "desc": "8.0.81 新见；TextStateLogicConfig 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_status",
+      "keys": [
+        {
+          "key": "clicfg_status_history_detail_prefetch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_status_history_detail_use_cache",
+      "title": "【8.0.81】历史状态详情使用本地缓存",
+      "desc": "8.0.81 新见；TextStateLogicConfig 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_status",
+      "keys": [
+        {
+          "key": "clicfg_status_history_detail_use_cache",
           "value": "1"
         }
       ]
@@ -3952,85 +3966,49 @@
       ]
     },
     {
-      "id": "clicfg_status_metoo_notify_ios",
-      "title": "通过「我也设个状态」发布时提醒该朋友",
-      "desc": "8.0.81 新见；TextStateMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_status",
+      "id": "clicfg_fav_recent_used",
+      "title": "【8.0.81】收藏显示最近使用的内容",
+      "desc": "8.0.81 新见；独立布尔开关, 参数 X 和 Y 另行配置；最低确认 8.0.81，写入 1。",
+      "category": "append_fav_notes",
       "keys": [
         {
-          "key": "clicfg_status_metoo_notify_ios",
+          "key": "clicfg_fav_recent_used",
           "value": "1"
         }
       ]
     },
     {
-      "id": "clicfg_textstate_ios_enable_notified_users",
-      "title": "设置状态时指定要提醒的朋友",
-      "desc": "8.0.81 新见；TextStateMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_status",
+      "id": "clicfg_fav_note_ecommerce_types_enabled",
+      "title": "【8.0.81】收藏笔记支持电商内容类型",
+      "desc": "8.0.81 新见；FavoritesMgr 初始化时读取；最低确认 8.0.81，写入 1。",
+      "category": "append_fav_notes",
       "keys": [
         {
-          "key": "clicfg_textstate_ios_enable_notified_users",
+          "key": "clicfg_fav_note_ecommerce_types_enabled",
           "value": "1"
         }
       ]
     },
     {
-      "id": "clicfg_textstate_ios_square_navigation_publish_entry",
-      "title": "状态广场导航栏显示发布入口",
-      "desc": "8.0.81 新见；TextStateMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_status",
+      "id": "clicfg_fav_note_new_types_enabled",
+      "title": "【8.0.81】收藏笔记支持新版内容类型",
+      "desc": "8.0.81 新见；FavoritesMgr 初始化时读取；最低确认 8.0.81，写入 1。",
+      "category": "append_fav_notes",
       "keys": [
         {
-          "key": "clicfg_textstate_ios_square_navigation_publish_entry",
+          "key": "clicfg_fav_note_new_types_enabled",
           "value": "1"
         }
       ]
     },
     {
-      "id": "clicfg_textstate_ios_square_publish_entry_redesign",
-      "title": "状态广场新版发布入口",
-      "desc": "8.0.81 新见；TextStateMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_status",
+      "id": "clicfg_fav_note_new_types_db_migration_enabled",
+      "title": "【8.0.81】收藏笔记新版内容类型的数据迁移",
+      "desc": "8.0.81 新见；数据迁移开关, 不控制界面入口；最低确认 8.0.81，写入 1。",
+      "category": "append_fav_notes",
       "keys": [
         {
-          "key": "clicfg_textstate_ios_square_publish_entry_redesign",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_textstate_notify_user_browse_enable",
-      "title": "状态浏览页显示提醒对象",
-      "desc": "8.0.81 新见；TextStateHeaderSectionView 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_status",
-      "keys": [
-        {
-          "key": "clicfg_textstate_notify_user_browse_enable",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_status_history_detail_prefetch",
-      "title": "提前加载历史状态详情",
-      "desc": "8.0.81 新见；TextStateLogicConfig 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_status",
-      "keys": [
-        {
-          "key": "clicfg_status_history_detail_prefetch",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_status_history_detail_use_cache",
-      "title": "历史状态详情使用本地缓存",
-      "desc": "8.0.81 新见；TextStateLogicConfig 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_status",
-      "keys": [
-        {
-          "key": "clicfg_status_history_detail_use_cache",
+          "key": "clicfg_fav_note_new_types_db_migration_enabled",
           "value": "1"
         }
       ]
@@ -4240,6 +4218,18 @@
       ]
     },
     {
+      "id": "clicfg_wenote_direct_convert_from_sns_and_c2c_ios",
+      "title": "【8.0.81】从朋友圈或聊天直接转换分享的笔记",
+      "desc": "8.0.81 新见；WeNoteFlutterViewController 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_fav_notes",
+      "keys": [
+        {
+          "key": "clicfg_wenote_direct_convert_from_sns_and_c2c_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_wenote_editor_distinguish_speaker_on_dictation_enable",
       "title": "笔记听写区分说话人",
       "desc": "WeNoteDictationController 读取布尔值；最低确认 8.0.79，写入 1。",
@@ -4384,66 +4374,6 @@
       ]
     },
     {
-      "id": "clicfg_fav_recent_used",
-      "title": "收藏显示最近使用的内容",
-      "desc": "8.0.81 新见；独立布尔开关, 参数 X 和 Y 另行配置；最低确认 8.0.81，写入 1。",
-      "category": "append8081_fav_notes",
-      "keys": [
-        {
-          "key": "clicfg_fav_recent_used",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_fav_note_ecommerce_types_enabled",
-      "title": "收藏笔记支持电商内容类型",
-      "desc": "8.0.81 新见；FavoritesMgr 初始化时读取；最低确认 8.0.81，写入 1。",
-      "category": "append8081_fav_notes",
-      "keys": [
-        {
-          "key": "clicfg_fav_note_ecommerce_types_enabled",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_fav_note_new_types_enabled",
-      "title": "收藏笔记支持新版内容类型",
-      "desc": "8.0.81 新见；FavoritesMgr 初始化时读取；最低确认 8.0.81，写入 1。",
-      "category": "append8081_fav_notes",
-      "keys": [
-        {
-          "key": "clicfg_fav_note_new_types_enabled",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_fav_note_new_types_db_migration_enabled",
-      "title": "收藏笔记新版内容类型的数据迁移",
-      "desc": "8.0.81 新见；数据迁移开关, 不控制界面入口；最低确认 8.0.81，写入 1。",
-      "category": "append8081_fav_notes",
-      "keys": [
-        {
-          "key": "clicfg_fav_note_new_types_db_migration_enabled",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_wenote_direct_convert_from_sns_and_c2c_ios",
-      "title": "从朋友圈或聊天直接转换分享的笔记",
-      "desc": "8.0.81 新见；WeNoteFlutterViewController 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_fav_notes",
-      "keys": [
-        {
-          "key": "clicfg_wenote_direct_convert_from_sns_and_c2c_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "clicfg_search_comment_use_auto_load_emojis_ios",
       "title": "搜索评论时自动加载表情",
       "desc": "FTSWebSearchUtil 读取布尔值；最低确认 8.0.79，写入 1。",
@@ -4463,6 +4393,18 @@
       "keys": [
         {
           "key": "clicfg_emoticon_edit_remove_background",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_emoji_hot_data_enabled",
+      "title": "【8.0.81】表情热门数据",
+      "desc": "8.0.81 新见；EmoticonUtil 读取整数, 非零时开启；最低确认 8.0.81，写入 1。",
+      "category": "append_emoticon",
+      "keys": [
+        {
+          "key": "clicfg_emoji_hot_data_enabled",
           "value": "1"
         }
       ]
@@ -4624,13 +4566,37 @@
       ]
     },
     {
-      "id": "clicfg_emoji_hot_data_enabled",
-      "title": "表情热门数据",
-      "desc": "8.0.81 新见；EmoticonUtil 读取整数, 非零时开启；最低确认 8.0.81，写入 1。",
-      "category": "append8081_emoticon",
+      "id": "clicfg_ask_xiaowei_chat_input_box_ios",
+      "title": "【8.0.81】聊天输入框的「问小微」半屏入口",
+      "desc": "8.0.81 新见；ChatBotVoIPMgr 读取布尔值, 还需小微服务和场景支持；最低确认 8.0.81，写入 1。",
+      "category": "append_xiaowei_ai",
       "keys": [
         {
-          "key": "clicfg_emoji_hot_data_enabled",
+          "key": "clicfg_ask_xiaowei_chat_input_box_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ask_xiaowei_chat_add_panel_ios",
+      "title": "【8.0.81】聊天「+」面板的「问小微」半屏入口",
+      "desc": "8.0.81 新见；ChatBotVoIPMgr 读取布尔值, 还需小微服务和场景支持；最低确认 8.0.81，写入 1。",
+      "category": "append_xiaowei_ai",
+      "keys": [
+        {
+          "key": "clicfg_ask_xiaowei_chat_add_panel_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ask_xiaowei_chat_all_underline_ios",
+      "title": "【8.0.81】聊天带下划线的内容打开「问小微」",
+      "desc": "8.0.81 新见；ChatBotVoIPMgr 读取布尔值, 还需小微服务和场景支持；最低确认 8.0.81，写入 1。",
+      "category": "append_xiaowei_ai",
+      "keys": [
+        {
+          "key": "clicfg_ask_xiaowei_chat_all_underline_ios",
           "value": "1"
         }
       ]
@@ -4672,6 +4638,42 @@
       ]
     },
     {
+      "id": "clicfg_recv_image_copy_ask_xiaowei_ios",
+      "title": "【8.0.81】对收到的图片使用「问小微」时复用图片信息",
+      "desc": "8.0.81 新见；读到整数 1 时进入对应分支；最低确认 8.0.81，写入 1。",
+      "category": "append_xiaowei_ai",
+      "keys": [
+        {
+          "key": "clicfg_recv_image_copy_ask_xiaowei_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ai_photo_preview_xiaowei_button_delay",
+      "title": "【8.0.81】图片预览延迟显示小微按钮",
+      "desc": "8.0.81 新见；整数等于 1 时开启；最低确认 8.0.81，写入 1。",
+      "category": "append_xiaowei_ai",
+      "keys": [
+        {
+          "key": "clicfg_ai_photo_preview_xiaowei_button_delay",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ai_photo_opt",
+      "title": "【8.0.81】小微拍照后校正图片方向",
+      "desc": "8.0.81 新见；整数等于 1 时执行画面方向校正；最低确认 8.0.81，写入 1。",
+      "category": "append_xiaowei_ai",
+      "keys": [
+        {
+          "key": "clicfg_ai_photo_opt",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_enable_xiaowei_task",
       "title": "小微任务入口",
       "desc": "WCXiaoweiTaskMgr 读取布尔值；最低确认 8.0.79，写入 1。",
@@ -4679,6 +4681,18 @@
       "keys": [
         {
           "key": "clicfg_enable_xiaowei_task",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wx_chatbot_recall_push_with_reddot",
+      "title": "【8.0.81】小微召回消息显示红点",
+      "desc": "8.0.81 新见；CBTAsstMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_xiaowei_ai",
+      "keys": [
+        {
+          "key": "clicfg_wx_chatbot_recall_push_with_reddot",
           "value": "1"
         }
       ]
@@ -4756,94 +4770,10 @@
       ]
     },
     {
-      "id": "clicfg_ask_xiaowei_chat_input_box_ios",
-      "title": "聊天输入框的「问小微」半屏入口",
-      "desc": "8.0.81 新见；ChatBotVoIPMgr 读取布尔值, 还需小微服务和场景支持；最低确认 8.0.81，写入 1。",
-      "category": "append8081_xiaowei_ai",
-      "keys": [
-        {
-          "key": "clicfg_ask_xiaowei_chat_input_box_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_ask_xiaowei_chat_add_panel_ios",
-      "title": "聊天「+」面板的「问小微」半屏入口",
-      "desc": "8.0.81 新见；ChatBotVoIPMgr 读取布尔值, 还需小微服务和场景支持；最低确认 8.0.81，写入 1。",
-      "category": "append8081_xiaowei_ai",
-      "keys": [
-        {
-          "key": "clicfg_ask_xiaowei_chat_add_panel_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_ask_xiaowei_chat_all_underline_ios",
-      "title": "聊天带下划线的内容打开「问小微」",
-      "desc": "8.0.81 新见；ChatBotVoIPMgr 读取布尔值, 还需小微服务和场景支持；最低确认 8.0.81，写入 1。",
-      "category": "append8081_xiaowei_ai",
-      "keys": [
-        {
-          "key": "clicfg_ask_xiaowei_chat_all_underline_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_recv_image_copy_ask_xiaowei_ios",
-      "title": "对收到的图片使用「问小微」时复用图片信息",
-      "desc": "8.0.81 新见；读到整数 1 时进入对应分支；最低确认 8.0.81，写入 1。",
-      "category": "append8081_xiaowei_ai",
-      "keys": [
-        {
-          "key": "clicfg_recv_image_copy_ask_xiaowei_ios",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_ai_photo_preview_xiaowei_button_delay",
-      "title": "图片预览延迟显示小微按钮",
-      "desc": "8.0.81 新见；整数等于 1 时开启；最低确认 8.0.81，写入 1。",
-      "category": "append8081_xiaowei_ai",
-      "keys": [
-        {
-          "key": "clicfg_ai_photo_preview_xiaowei_button_delay",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_ai_photo_opt",
-      "title": "小微拍照后校正图片方向",
-      "desc": "8.0.81 新见；整数等于 1 时执行画面方向校正；最低确认 8.0.81，写入 1。",
-      "category": "append8081_xiaowei_ai",
-      "keys": [
-        {
-          "key": "clicfg_ai_photo_opt",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_wx_chatbot_recall_push_with_reddot",
-      "title": "小微召回消息显示红点",
-      "desc": "8.0.81 新见；CBTAsstMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_xiaowei_ai",
-      "keys": [
-        {
-          "key": "clicfg_wx_chatbot_recall_push_with_reddot",
-          "value": "1"
-        }
-      ]
-    },
-    {
       "id": "clicfg_enable_schedule_v3",
-      "title": "聊天消息新版「设置提醒」面板",
+      "title": "【8.0.81】聊天消息新版「设置提醒」面板",
       "desc": "8.0.81 新见；WCScheduleMgr 初始化时缓存, 默认关闭；最低确认 8.0.81，写入 1。",
-      "category": "append8081_schedule",
+      "category": "append_schedule",
       "keys": [
         {
           "key": "clicfg_enable_schedule_v3",
@@ -4853,9 +4783,9 @@
     },
     {
       "id": "clicfg_enable_schedule_alarm",
-      "title": "设置提醒：使用闹钟提醒我（iOS 26 起）",
+      "title": "【8.0.81】设置提醒：使用闹钟提醒我（iOS 26 起）",
       "desc": "8.0.81 新见；需新版提醒和 iOS 26 及以上, 首次使用需授权系统闹钟, 此项默认开启；最低确认 8.0.81，写入 1。",
-      "category": "append8081_schedule",
+      "category": "append_schedule",
       "keys": [
         {
           "key": "clicfg_enable_schedule_alarm",
@@ -4865,9 +4795,9 @@
     },
     {
       "id": "clicfg_enable_schedule_new",
-      "title": "提醒管理页显示「新建提醒」",
+      "title": "【8.0.81】提醒管理页显示「新建提醒」",
       "desc": "8.0.81 新见；需新版提醒面板；最低确认 8.0.81，写入 1。",
-      "category": "append8081_schedule",
+      "category": "append_schedule",
       "keys": [
         {
           "key": "clicfg_enable_schedule_new",
@@ -4877,9 +4807,9 @@
     },
     {
       "id": "clicfg_enable_schedule_repeat_alarm",
-      "title": "重复提醒：使用系统闹钟（iOS 26 起）",
+      "title": "【8.0.81】重复提醒：使用系统闹钟（iOS 26 起）",
       "desc": "8.0.81 新见；需重复提醒和系统闹钟均可用；最低确认 8.0.81，写入 1。",
-      "category": "append8081_schedule",
+      "category": "append_schedule",
       "keys": [
         {
           "key": "clicfg_enable_schedule_repeat_alarm",
@@ -4889,9 +4819,9 @@
     },
     {
       "id": "clicfg_enable_schedule_edit",
-      "title": "编辑已创建的微信提醒",
+      "title": "【8.0.81】编辑已创建的微信提醒",
       "desc": "8.0.81 新见；需新版提醒面板；最低确认 8.0.81，写入 1。",
-      "category": "append8081_schedule",
+      "category": "append_schedule",
       "keys": [
         {
           "key": "clicfg_enable_schedule_edit",
@@ -4901,9 +4831,9 @@
     },
     {
       "id": "clicfg_enable_schedule_repeat",
-      "title": "设置重复提醒",
+      "title": "【8.0.81】设置重复提醒",
       "desc": "8.0.81 新见；需新版提醒面板；最低确认 8.0.81，写入 1。",
-      "category": "append8081_schedule",
+      "category": "append_schedule",
       "keys": [
         {
           "key": "clicfg_enable_schedule_repeat",
@@ -4913,9 +4843,9 @@
     },
     {
       "id": "clicfg_enable_schedule_biz_recommend_date",
-      "title": "设置提醒时推荐日期",
+      "title": "【8.0.81】设置提醒时推荐日期",
       "desc": "8.0.81 新见；需新版提醒面板；最低确认 8.0.81，写入 1。",
-      "category": "append8081_schedule",
+      "category": "append_schedule",
       "keys": [
         {
           "key": "clicfg_enable_schedule_biz_recommend_date",
@@ -4925,9 +4855,9 @@
     },
     {
       "id": "clicfg_schedule_wa",
-      "title": "小程序菜单显示「添加到提醒」",
+      "title": "【8.0.81】小程序菜单显示「添加到提醒」",
       "desc": "8.0.81 新见；WAExptProxy 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_schedule",
+      "category": "append_schedule",
       "keys": [
         {
           "key": "clicfg_schedule_wa",
@@ -5284,6 +5214,54 @@
       ]
     },
     {
+      "id": "clicfg_ios_wxa_game_quick_reply_landscape",
+      "title": "【8.0.81】横屏小游戏内快捷回复消息",
+      "desc": "8.0.81 新见；适用于横屏小游戏场景；最低确认 8.0.81，写入 1。",
+      "category": "append_utility",
+      "keys": [
+        {
+          "key": "clicfg_ios_wxa_game_quick_reply_landscape",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_migration_enable_background_task",
+      "title": "【8.0.81】聊天记录迁移支持后台任务",
+      "desc": "8.0.81 新见；WXGMigrationAccountMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_utility",
+      "keys": [
+        {
+          "key": "clicfg_migration_enable_background_task",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_migration_unified_start",
+      "title": "【8.0.81】聊天记录迁移使用统一启动流程",
+      "desc": "8.0.81 新见；WXGMigrationAccountMgr 读取布尔值；最低确认 8.0.81，写入 1。",
+      "category": "append_utility",
+      "keys": [
+        {
+          "key": "clicfg_migration_unified_start",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_roam_backup_enable_background_task",
+      "title": "【8.0.81】漫游备份支持后台任务",
+      "desc": "8.0.81 新见；后台任务布尔开关；最低确认 8.0.81，写入 1。",
+      "category": "append_utility",
+      "keys": [
+        {
+          "key": "clicfg_roam_backup_enable_background_task",
+          "value": "1"
+        }
+      ]
+    },
+    {
       "id": "clicfg_service_notice_template_message_fold_switch",
       "title": "服务通知中折叠模板消息",
       "desc": "TemplateMsgFoldMgr 读取布尔值；最低确认 8.0.79，写入 1。",
@@ -5327,54 +5305,6 @@
       "keys": [
         {
           "key": "WXKBCommunicateSwitch",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_ios_wxa_game_quick_reply_landscape",
-      "title": "横屏小游戏内快捷回复消息",
-      "desc": "8.0.81 新见；适用于横屏小游戏场景；最低确认 8.0.81，写入 1。",
-      "category": "append8081_utility",
-      "keys": [
-        {
-          "key": "clicfg_ios_wxa_game_quick_reply_landscape",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_migration_enable_background_task",
-      "title": "聊天记录迁移支持后台任务",
-      "desc": "8.0.81 新见；WXGMigrationAccountMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_utility",
-      "keys": [
-        {
-          "key": "clicfg_migration_enable_background_task",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_migration_unified_start",
-      "title": "聊天记录迁移使用统一启动流程",
-      "desc": "8.0.81 新见；WXGMigrationAccountMgr 读取布尔值；最低确认 8.0.81，写入 1。",
-      "category": "append8081_utility",
-      "keys": [
-        {
-          "key": "clicfg_migration_unified_start",
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "id": "clicfg_roam_backup_enable_background_task",
-      "title": "漫游备份支持后台任务",
-      "desc": "8.0.81 新见；后台任务布尔开关；最低确认 8.0.81，写入 1。",
-      "category": "append8081_utility",
-      "keys": [
-        {
-          "key": "clicfg_roam_backup_enable_background_task",
           "value": "1"
         }
       ]
